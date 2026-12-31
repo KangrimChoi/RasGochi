@@ -1,0 +1,6 @@
+openai
+python-dotenv
+pydantic
+pillow
+adafruit-circuitpython-ssd1306
+RPi.GPIO
