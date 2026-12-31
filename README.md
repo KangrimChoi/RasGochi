@@ -3,7 +3,7 @@
 라즈베리파이로 만든 **GPT 기반 감정 반응 다마고치 고양이**입니다.
 사용자가 말을 걸면 GPT가 고양이 이모티콘 표정과 감정을 생성하고, OLED에 표정을 띄우며 부저로 감정에 맞는 울음소리를 냅니다.
 
-<img src="docs/demo.png" alt="RasGochi 시연" width="66%">
+<p align="center"><img src="docs/demo.png" alt="RasGochi 시연" width="66%"></p>
 
 ```
 >>>You: 오늘 시험 잘 봤어!
